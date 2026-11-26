@@ -29,6 +29,7 @@
         <h1>Станіслав Холопкін</h1>
         <p style="letter-spacing: 0.5px;">Студент спеціальності «Кібербезпека» | Junior розробник</p>
         <nav>
+            <button id="theme-toggle" type="button" style="margin-top: 10px; padding: 6px 14px; cursor: pointer;"> Змінити тему</button>
             <ul>
                 <li><a href="#about">Про мене</a></li>
                 <li><a href="#skills">Навички</a></li>
@@ -85,12 +86,30 @@
             <p>Національний університет «Львівська політехніка»</p>
             <p>Бакалавр, спеціальність: «Кібербезпека» (2025 – 2029)</p>
         </section>
+
+        <section id="reviews" class="card">
+            <h2>Відгуки роботодавців</h2>
+            <div id="comments-container"></div>
+        </section>
     </main>
 
     <footer id="contacts" class="card">
         <h2>Контакти</h2>
         <p>Email: <a href="https://youtu.be/dQw4w9WgXcQ?si=-PH-_oOb1voAVBmt">adam.hilt@student.lpnu.ua</a></p>
-        <p>GitHub: <a href="https://youtu.be/dQw4w9WgXcQ?si=-PH-_oOb1voAVBmt" target="_blank" rel="noopener noreferrer">Профіль GitHub</a></p>
+        <p>GitHub: <a href="https://github.com/StanTheMove/WebProggrammingKB" target="_blank" rel="noopener noreferrer">Профіль GitHub</a></p>
     </footer>
+    <div class="card" style="max-width: 400px; width: 90%; position: relative;">
+        <button id="close-modal" type="button" style="float: right; cursor: pointer;">✕</button>
+        <h2>Зворотний зв'язок</h2>
+        <form action="https://formspree.io/f/mzerowko" method="POST" style="display: flex; flex-direction: column; gap: 10px;">
+            <input type="text" name="name" placeholder="Ім'я" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="phone" placeholder="Номер телефону" required>
+            <textarea name="message" placeholder="Повідомлення" rows="3" required></textarea>
+            <button type="submit">Надіслати</button>
+        </form>
+    </div>
+</div>
+    <script src="script.js"></script>
 </body>
 </html>

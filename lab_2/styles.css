@@ -222,3 +222,29 @@ footer a:focus {
         gap: 8px;
     }
 }
+body.dark-theme {
+    --card-bg: rgba(30, 30, 36, 0.9);
+    --text-color: #e4e4e7;
+    --accent-glow: rgba(0, 0, 0, 0.5);
+    background: #121212;
+    color: var(--text-color);
+}
+
+body.dark-theme .card,
+body.dark-theme #main-header {
+    background-color: #1e1e24;
+    color: #f4f4f5;
+    border-color: #3f3f46;
+}
+
+body.dark-theme .skill-category,
+body.dark-theme nav a,
+body.dark-theme article em {
+    background-color: #27272a;
+    color: #f4f4f5;
+    border-color: #3f3f46;
+}
+
+body.dark-theme h3 {
+    color: var(--primary-pink);
+}
