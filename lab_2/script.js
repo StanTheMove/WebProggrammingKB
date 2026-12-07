@@ -15,7 +15,7 @@
             footer.appendChild(infoEl);
         }
 
-        const VARIANT = 1; 
+        const VARIANT = 22; 
         fetch(`https://jsonplaceholder.typicode.com/posts/${VARIANT}/comments`)
             .then(res => res.json())
             .then(comments => {
